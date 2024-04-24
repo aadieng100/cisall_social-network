@@ -1,5 +1,4 @@
 FROM golang:1.18-alpine
-LABEL maintainer="SpectreH"
 LABEL org.label-schema.schema-version="1.0"
 LABEL org.label-schema.description="Social-Network frontend"
 

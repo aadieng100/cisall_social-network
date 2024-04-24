@@ -7,8 +7,6 @@ RUN apk add build-base
 RUN mkdir -p /usr/src/back/
 WORKDIR /usr/src/back/
 COPY . /usr/src/back/
-RUN rm /usr/src/back/db/network.db
-RUN touch /usr/src/back/db/network.db
 
 RUN go mod download
 RUN go build -o /server

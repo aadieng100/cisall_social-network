@@ -1,6 +1,6 @@
 <p align="center">
   <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Project logo"></a>
+ <img width=200px height=200px src="https://img.freepik.com/premium-vector/social-media-network_23-2147525645.jpg?size=626&ext=jpg&ga=GA1.1.1427947033.1705931150&semt=ais" alt="Project logo"></a>
 </p>
 
 <h3 align="center">Social-Network</h3>
@@ -34,24 +34,24 @@ This project is a Facebook-like social network application that includes feature
 
 The application includes the following features:
 
-User registration and login with sessions and cookies for authentication
-User profiles with public and private settings
-Ability to follow/unfollow other users
-Creation of posts and comments with privacy settings
-Creation of groups with invitations and requests
-Real-time private and group messaging using Websocket
-Notifications for following requests, group invitations and requests, and group events using Websocket
-Dockerized deployment with separate backend and frontend images
+- User registration and login with sessions and cookies for authentication
+- User profiles with public and private settings
+- Ability to follow/unfollow other users
+- Creation of posts and comments with privacy settings
+- Creation of groups with invitations and requests
+- Real-time private and group messaging using Websocket
+- Notifications for following requests, group invitations and requests, and group events using - Websocket
+- Dockerized deployment with separate backend and frontend images
 
 ## 🧐 Technologies Used <a name = "technologiesused"></a>
 
-Frontend: React (JavaScript framework)
-Backend: Golang (Go programming language)
-Database: SQLite
-WebSocket: Gorilla WebSocket package
-Migration: golang-migrate package
-Authentication: Sessions and cookies
-Containerization: Docker
+- Frontend: Vue (JavaScript framework)
+- Backend: Golang (Go programming language)
+- Database: SQLite
+- WebSocket: Gorilla WebSocket package
+- Migration: golang-migrate package
+- Authentication: Sessions and cookies
+- Containerization: Docker
 
 ## 🏁 Getting Started <a name = "getting_started"></a>
 
@@ -61,56 +61,54 @@ Install dependencies for both frontend and backend
 Configure the database and migrations
 Start the frontend and backend servers
 
-### Installing
+## 📂 Installing
 
-A step by step series of examples that tell you how to get a development env running.
+A step by step series that tell you how to get a development env running.
 
-Say what the step will be
-
-```
-Give the example
+``` script
+cd frontend/
 ```
 
-And repeat
-
+``` js
+npm run serve
 ```
-until finished
-```
-
-End with an example of getting some data out of the system or using it for a little demo.
 
 ## 🔧 Running the tests <a name = "tests"></a>
 
-Explain how to run the automated tests for this system.
+### Backend
 
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
+``` script
+cd backend/
 ```
 
-### And coding style tests
+And
 
-Explain what these tests test and why
-
+``` golang
+go run .
 ```
-Give an example
+
+## Frontend
+
+``` console
+cd frontend/
+```
+
+``` javaScript
+npm run serve
 ```
 
 ## 🎈 Usage <a name="usage"></a>
 
 Once the application is running, users can access the following features:
 
-Registration and login
-Follow/unfollow other users
-View profiles (public or private)
-Create and interact with posts (text, images, GIFs)
-Create and join groups
-Participate in group events
-Send private messages and group messages
-Receive notifications for various activities
+- Registration and login
+- Follow/unfollow other users
+- View profiles (public or private)
+- Create and interact with posts (text, images, GIFs)
+- Create and join groups
+- Participate in group events
+- Send private messages and group messages
+- Receive notifications for various activities
 
 ## 🚀 Deployment <a name = "deployment"></a>
 
